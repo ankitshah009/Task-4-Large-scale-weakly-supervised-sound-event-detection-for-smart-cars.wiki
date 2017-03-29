@@ -37,7 +37,6 @@ Usage
 ---
 $python download_youtube_audio_from_csv_and_delete_original_standalone.py  <CSV filename - relative path is also fine>
 Sample Usage -  python download_youtube_audio_from_csv_and_delete_original_standalone.py training_set.csv 
----
 
 ---
 User Modifiable Parameters and Options 
